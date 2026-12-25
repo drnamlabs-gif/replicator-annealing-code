@@ -1,0 +1,97 @@
+rastrigin      10 CMA-ES(big)            3.0/10               med 1.99e+00 [1.0e+00,2.2e+00] solved  0/15
+rastrigin      10 sep-CMA                3.0/20               med 5.34e-01 [2.0e-01,1.8e+00] solved  0/15
+rastrigin      30 CMA-ES(big)            1.0/4                med 1.29e+01 [1.1e+01,1.5e+01] solved  0/15
+rastrigin      30 sep-CMA                3.0/20               med 2.03e+00 [1.0e+00,3.6e+00] solved  0/15
+rot-rastrigin  10 CMA-ES(big)            1.0/10               med 1.99e+00 [5.4e-01,2.7e+00] solved  0/15
+rot-rastrigin  10 sep-CMA                3.0/20               med 9.24e-03 [1.0e-03,1.0e+00] solved  0/15
+rot-rastrigin  10 RA-full                15/0.3/1.0           med 3.23e+00 [2.0e+00,4.5e+00] solved  0/15
+rot-rastrigin  10 RA-diag                15/0.1/1.0           med 4.98e+00 [3.5e+00,6.6e+00] solved  0/15
+rot-rastrigin  30 CMA-ES(big)            3.0/4                med 1.19e+01 [1.0e+01,1.4e+01] solved  0/15
+rot-rastrigin  30 sep-CMA                1.0/20               med 4.86e+00 [2.7e+00,5.1e+00] solved  0/15
+rot-rastrigin  30 RA-full                5/0.3/0.3            med 1.60e+01 [1.2e+01,2.3e+01] solved  0/15
+rot-rastrigin  30 RA-diag                5/0.3/1.0            med 1.09e+01 [9.5e+00,1.4e+01] solved  0/15
+t 151.06114172935486
+sphere         10 RA-full:b monotone, c=0 (default) 5/.3/.3              med 6.91e-13 [5.9e-13,1.1e-12] solved 15/15 | L(mean) 6.9e-13 sd 1.8e-06 b 1.3e+11 minESS/N 0.26 viol 0.01
+sphere         10 RA-full:b free [breaks Thm3] 5/.3/.3              med 1.74e-12 [1.3e-12,2.4e-12] solved 15/15 | L(mean) 1.7e-12 sd 2.7e-06 b 6.0e+10 minESS/N 0.30 viol 0.00
+sphere         10 RA-full:no 1/ESS cov correction 5/.3/.3              med 6.49e-14 [5.7e-14,1.1e-13] solved 15/15 | L(mean) 6.5e-14 sd 5.2e-07 b 1.5e+12 minESS/N 0.26 viol 0.01
+sphere         10 RA-full:b growth cap 10x 5/.3/.3              med 6.91e-13 [6.1e-13,1.1e-12] solved 15/15 | L(mean) 6.9e-13 sd 1.8e-06 b 1.3e+11 minESS/N 0.26 viol 0.01
+sphere         10 RA-full:c=1e-3 const   5/.3/.3              med 3.37e-03 [2.4e-03,3.9e-03] solved  0/15 | L(mean) 3.4e-03 sd 1.5e-01 b 3.6e+01 minESS/N 0.11 viol 0.26
+sphere         10 RA-full:c=1e-2 decaying 5/.3/.3              med 8.00e-13 [6.9e-13,1.3e-12] solved 15/15 | L(mean) 8.0e-13 sd 1.9e-06 b 1.1e+11 minESS/N 0.26 viol 0.01
+ellipsoid      10 RA-full:b monotone, c=0 (default) 5/.3/.3              med 5.67e-09 [4.7e-09,9.2e-09] solved 15/15 | L(mean) 5.7e-09 sd 5.6e-05 b 1.5e+07 minESS/N 0.27 viol 0.01
+ellipsoid      10 RA-full:b free [breaks Thm3] 5/.3/.3              med 1.30e-08 [9.7e-09,2.0e-08] solved 15/15 | L(mean) 1.3e-08 sd 8.4e-05 b 6.7e+06 minESS/N 0.30 viol 0.00
+ellipsoid      10 RA-full:no 1/ESS cov correction 5/.3/.3              med 8.32e-10 [5.8e-10,1.2e-09] solved 15/15 | L(mean) 8.3e-10 sd 2.0e-05 b 1.3e+08 minESS/N 0.25 viol 0.01
+ellipsoid      10 RA-full:b growth cap 10x 5/.3/.3              med 5.67e-09 [4.6e-09,8.9e-09] solved 15/15 | L(mean) 5.7e-09 sd 5.5e-05 b 1.6e+07 minESS/N 0.27 viol 0.01
+ellipsoid      10 RA-full:c=1e-3 const   5/.3/.3              med 1.68e+02 [1.3e+02,2.0e+02] solved  0/15 | L(mean) 1.7e+02 sd 8.8e-01 b 6.2e-04 minESS/N 0.14 viol 0.13
+ellipsoid      10 RA-full:c=1e-2 decaying 5/.3/.3              med 1.22e-08 [1.1e-08,2.1e-08] solved 15/15 | L(mean) 1.2e-08 sd 9.1e-05 b 6.7e+06 minESS/N 0.27 viol 0.01
+rosenbrock     10 RA-full:b monotone, c=0 (default) 5/.3/.3              med 4.21e+00 [3.4e+00,4.5e+00] solved  0/15 | L(mean) 4.2e+00 sd 4.7e-03 b 1.6e+02 minESS/N 0.12 viol 0.19
+rosenbrock     10 RA-full:b free [breaks Thm3] 5/.3/.3              med 4.47e+00 [3.6e+00,4.9e+00] solved  0/15 | L(mean) 4.5e+00 sd 8.3e-03 b 5.5e+01 minESS/N 0.30 viol 0.00
+rosenbrock     10 RA-full:no 1/ESS cov correction 5/.3/.3              med 4.84e+00 [4.0e+00,5.2e+00] solved  0/15 | L(mean) 4.8e+00 sd 3.2e-03 b 2.7e+02 minESS/N 0.13 viol 0.18
+rosenbrock     10 RA-full:b growth cap 10x 5/.3/.3              med 4.21e+00 [3.4e+00,4.5e+00] solved  0/15 | L(mean) 4.2e+00 sd 4.7e-03 b 1.7e+02 minESS/N 0.12 viol 0.19
+rosenbrock     10 RA-full:c=1e-3 const   5/.3/.3              med 8.23e+00 [7.9e+00,8.6e+00] solved  0/15 | L(mean) 8.5e+00 sd 1.6e-01 b 3.3e-01 minESS/N 0.13 viol 0.22
+rosenbrock     10 RA-full:c=1e-2 decaying 5/.3/.3              med 4.19e+00 [3.4e+00,4.6e+00] solved  0/15 | L(mean) 4.2e+00 sd 4.8e-03 b 1.6e+02 minESS/N 0.12 viol 0.18
+rastrigin      10 RA-full:b monotone, c=0 (default) 5/.3/.3              med 2.98e+00 [1.5e+00,3.0e+00] solved  0/15 | L(mean) 3.0e+00 sd 1.6e-04 b 7.2e+04 minESS/N 0.09 viol 0.24
+rastrigin      10 RA-full:b free [breaks Thm3] 5/.3/.3              med 1.99e+00 [2.0e+00,2.7e+00] solved  0/15 | L(mean) 2.0e+00 sd 4.8e-03 b 8.5e+01 minESS/N 0.30 viol 0.00
+rastrigin      10 RA-full:no 1/ESS cov correction 5/.3/.3              med 2.98e+00 [2.0e+00,3.0e+00] solved  0/15 | L(mean) 3.0e+00 sd 5.3e-06 b 6.3e+07 minESS/N 0.10 viol 0.14
+rastrigin      10 RA-full:b growth cap 10x 5/.3/.3              med 1.99e+00 [9.9e-01,3.0e+00] solved  2/15 | L(mean) 2.0e+00 sd 2.7e-04 b 2.5e+04 minESS/N 0.08 viol 0.26
+rastrigin      10 RA-full:c=1e-3 const   5/.3/.3              med 3.48e+00 [2.7e+00,8.1e+00] solved  0/15 | L(mean) 3.5e+00 sd 1.7e-01 b 1.5e-01 minESS/N 0.07 viol 0.51
+rastrigin      10 RA-full:c=1e-2 decaying 5/.3/.3              med 2.98e+00 [3.0e+00,4.0e+00] solved  0/15 | L(mean) 3.0e+00 sd 2.9e-04 b 2.9e+04 minESS/N 0.10 viol 0.26
+ackley         10 RA-full:b monotone, c=0 (default) 5/.3/.3              med 1.05e-06 [8.8e-07,1.3e-06] solved  6/15 | L(mean) 1.1e-06 sd 1.7e-06 b 9.9e+05 minESS/N 0.09 viol 0.14
+ackley         10 RA-full:b free [breaks Thm3] 5/.3/.3              med 4.23e-06 [3.5e-06,4.8e-06] solved  0/15 | L(mean) 4.2e-06 sd 6.8e-06 b 2.2e+05 minESS/N 0.30 viol 0.00
+ackley         10 RA-full:no 1/ESS cov correction 5/.3/.3              med 2.55e-07 [1.9e-07,2.9e-07] solved 15/15 | L(mean) 2.5e-07 sd 3.5e-07 b 4.8e+06 minESS/N 0.12 viol 0.13
+ackley         10 RA-full:b growth cap 10x 5/.3/.3              med 1.05e-06 [8.8e-07,1.3e-06] solved  6/15 | L(mean) 1.0e-06 sd 1.7e-06 b 9.9e+05 minESS/N 0.09 viol 0.14
+ackley         10 RA-full:c=1e-3 const   5/.3/.3              med 9.56e-02 [8.5e-02,1.1e-01] solved  0/15 | L(mean) 9.6e-02 sd 1.5e-01 b 7.0e+00 minESS/N 0.09 viol 0.48
+ackley         10 RA-full:c=1e-2 decaying 5/.3/.3              med 1.13e-06 [9.4e-07,1.4e-06] solved  5/15 | L(mean) 1.1e-06 sd 1.8e-06 b 9.2e+05 minESS/N 0.09 viol 0.14
+step           10 RA-full:b monotone, c=0 (default) 5/.3/.3              med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 | L(mean) 0.0e+00 sd 3.2e-02 b 1.1e+27 minESS/N 0.22 viol 0.01
+step           10 RA-full:b free [breaks Thm3] 5/.3/.3              med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 | L(mean) 0.0e+00 sd 3.2e-02 b 4.1e+28 minESS/N 0.30 viol 0.00
+step           10 RA-full:no 1/ESS cov correction 5/.3/.3              med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 | L(mean) 0.0e+00 sd 2.6e-02 b 3.0e+20 minESS/N 0.21 viol 0.01
+step           10 RA-full:b growth cap 10x 5/.3/.3              med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 | L(mean) 0.0e+00 sd 3.2e-02 b 2.9e+87 minESS/N 0.22 viol 0.00
+step           10 RA-full:c=1e-3 const   5/.3/.3              med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 | L(mean) 0.0e+00 sd 1.6e-01 b 2.3e+01 minESS/N 0.08 viol 0.43
+step           10 RA-full:c=1e-2 decaying 5/.3/.3              med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 | L(mean) 0.0e+00 sd 3.2e-02 b 2.8e+27 minESS/N 0.22 viol 0.01
+sphere         30 RA-full:b monotone, c=0 (default) 5/.3/.3              med 1.36e-07 [1.2e-07,2.0e-07] solved 15/15 | L(mean) 1.4e-07 sd 3.6e-04 b 1.3e+06 minESS/N 0.26 viol 0.01
+sphere         30 RA-full:b free [breaks Thm3] 5/.3/.3              med 2.14e-07 [1.8e-07,2.9e-07] solved 15/15 | L(mean) 2.1e-07 sd 4.7e-04 b 7.6e+05 minESS/N 0.30 viol 0.00
+sphere         30 RA-full:no 1/ESS cov correction 5/.3/.3              med 5.94e-08 [5.2e-08,8.3e-08] solved 15/15 | L(mean) 5.9e-08 sd 2.2e-04 b 3.4e+06 minESS/N 0.26 viol 0.01
+sphere         30 RA-full:b growth cap 10x 5/.3/.3              med 1.36e-07 [1.2e-07,2.0e-07] solved 15/15 | L(mean) 1.4e-07 sd 3.6e-04 b 1.3e+06 minESS/N 0.26 viol 0.01
+sphere         30 RA-full:c=1e-3 const   5/.3/.3              med 1.09e-02 [8.9e-03,1.3e-02] solved  0/15 | L(mean) 1.1e-02 sd 1.8e-01 b 7.5e+00 minESS/N 0.17 viol 0.09
+sphere         30 RA-full:c=1e-2 decaying 5/.3/.3              med 1.40e-07 [1.2e-07,2.0e-07] solved 15/15 | L(mean) 1.4e-07 sd 3.7e-04 b 1.3e+06 minESS/N 0.26 viol 0.01
+ellipsoid      30 RA-full:b monotone, c=0 (default) 5/.3/.3              med 4.73e-02 [2.0e-02,1.6e-01] solved  0/15 | L(mean) 4.7e-02 sd 2.2e-02 b 2.6e+01 minESS/N 0.24 viol 0.01
+ellipsoid      30 RA-full:b free [breaks Thm3] 5/.3/.3              med 1.14e-01 [2.9e-02,2.4e-01] solved  0/15 | L(mean) 1.1e-01 sd 2.4e-02 b 1.6e+01 minESS/N 0.30 viol 0.00
+ellipsoid      30 RA-full:no 1/ESS cov correction 5/.3/.3              med 2.59e-01 [5.8e-02,5.9e-01] solved  0/15 | L(mean) 3.2e-01 sd 2.3e-02 b 1.5e+01 minESS/N 0.24 viol 0.01
+ellipsoid      30 RA-full:b growth cap 10x 5/.3/.3              med 4.73e-02 [2.0e-02,1.6e-01] solved  0/15 | L(mean) 4.7e-02 sd 2.2e-02 b 2.6e+01 minESS/N 0.24 viol 0.01
+ellipsoid      30 RA-full:c=1e-3 const   5/.3/.3              med 1.17e+03 [8.7e+02,1.3e+03] solved  0/15 | L(mean) 1.2e+03 sd 6.9e-01 b 1.1e-04 minESS/N 0.20 viol 0.01
+ellipsoid      30 RA-full:c=1e-2 decaying 5/.3/.3              med 5.09e-02 [2.3e-02,1.7e-01] solved  0/15 | L(mean) 5.1e-02 sd 2.1e-02 b 2.4e+01 minESS/N 0.25 viol 0.01
+rosenbrock     30 RA-full:b monotone, c=0 (default) 5/.3/.3              med 2.64e+01 [2.6e+01,2.7e+01] solved  0/15 | L(mean) 2.6e+01 sd 6.1e-03 b 5.8e+01 minESS/N 0.19 viol 0.04
+rosenbrock     30 RA-full:b free [breaks Thm3] 5/.3/.3              med 2.66e+01 [2.6e+01,2.7e+01] solved  0/15 | L(mean) 2.7e+01 sd 7.4e-03 b 3.3e+01 minESS/N 0.30 viol 0.00
+rosenbrock     30 RA-full:no 1/ESS cov correction 5/.3/.3              med 2.65e+01 [2.6e+01,2.7e+01] solved  0/15 | L(mean) 2.7e+01 sd 5.4e-03 b 6.5e+01 minESS/N 0.18 viol 0.04
+rosenbrock     30 RA-full:b growth cap 10x 5/.3/.3              med 2.64e+01 [2.6e+01,2.7e+01] solved  0/15 | L(mean) 2.6e+01 sd 6.1e-03 b 5.8e+01 minESS/N 0.19 viol 0.04
+rosenbrock     30 RA-full:c=1e-3 const   5/.3/.3              med 3.15e+01 [3.1e+01,3.2e+01] solved  0/15 | L(mean) 3.2e+01 sd 1.9e-01 b 6.7e-02 minESS/N 0.16 viol 0.06
+rosenbrock     30 RA-full:c=1e-2 decaying 5/.3/.3              med 2.64e+01 [2.6e+01,2.7e+01] solved  0/15 | L(mean) 2.6e+01 sd 5.9e-03 b 5.7e+01 minESS/N 0.18 viol 0.04
+rastrigin      30 RA-full:b monotone, c=0 (default) 5/.3/.3              med 1.26e+01 [9.3e+00,1.7e+01] solved  0/15 | L(mean) 1.3e+01 sd 1.4e-02 b 2.4e+00 minESS/N 0.10 viol 0.23
+rastrigin      30 RA-full:b free [breaks Thm3] 5/.3/.3              med 3.06e+01 [2.5e+01,6.9e+01] solved  0/15 | L(mean) 3.1e+01 sd 7.6e-02 b 1.4e-01 minESS/N 0.30 viol 0.00
+rastrigin      30 RA-full:no 1/ESS cov correction 5/.3/.3              med 9.96e+00 [7.7e+00,1.4e+01] solved  0/15 | L(mean) 1.0e+01 sd 6.6e-03 b 8.0e+00 minESS/N 0.12 viol 0.17
+rastrigin      30 RA-full:b growth cap 10x 5/.3/.3              med 1.75e+01 [1.4e+01,2.2e+01] solved  0/15 | L(mean) 1.8e+01 sd 1.6e-02 b 1.9e+00 minESS/N 0.11 viol 0.23
+rastrigin      30 RA-full:c=1e-3 const   5/.3/.3              med 1.16e+02 [1.0e+02,1.3e+02] solved  0/15 | L(mean) 1.4e+02 sd 3.6e-01 b 4.4e-02 minESS/N 0.11 viol 0.39
+rastrigin      30 RA-full:c=1e-2 decaying 5/.3/.3              med 1.15e+01 [1.0e+01,1.8e+01] solved  0/15 | L(mean) 1.2e+01 sd 1.5e-02 b 2.0e+00 minESS/N 0.11 viol 0.22
+ackley         30 RA-full:b monotone, c=0 (default) 5/.3/.3              med 2.46e-04 [2.3e-04,3.2e-04] solved  0/15 | L(mean) 2.5e-04 sd 3.3e-04 b 7.0e+03 minESS/N 0.13 viol 0.10
+ackley         30 RA-full:b free [breaks Thm3] 5/.3/.3              med 5.95e-04 [5.2e-04,6.6e-04] solved  0/15 | L(mean) 5.9e-04 sd 8.0e-04 b 2.7e+03 minESS/N 0.30 viol 0.00
+ackley         30 RA-full:no 1/ESS cov correction 5/.3/.3              med 1.57e-04 [1.4e-04,1.9e-04] solved  0/15 | L(mean) 1.6e-04 sd 1.8e-04 b 1.2e+04 minESS/N 0.14 viol 0.09
+ackley         30 RA-full:b growth cap 10x 5/.3/.3              med 2.46e-04 [2.3e-04,3.2e-04] solved  0/15 | L(mean) 2.5e-04 sd 3.3e-04 b 7.0e+03 minESS/N 0.13 viol 0.10
+ackley         30 RA-full:c=1e-3 const   5/.3/.3              med 1.05e-01 [8.9e-02,1.2e-01] solved  0/15 | L(mean) 1.1e-01 sd 1.8e-01 b 6.5e+00 minESS/N 0.10 viol 0.36
+ackley         30 RA-full:c=1e-2 decaying 5/.3/.3              med 2.47e-04 [2.4e-04,3.2e-04] solved  0/15 | L(mean) 2.5e-04 sd 3.3e-04 b 6.9e+03 minESS/N 0.13 viol 0.10
+step           30 RA-full:b monotone, c=0 (default) 5/.3/.3              med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 | L(mean) 0.0e+00 sd 3.3e-02 b 7.0e+32 minESS/N 0.25 viol 0.00
+step           30 RA-full:b free [breaks Thm3] 5/.3/.3              med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 | L(mean) 0.0e+00 sd 3.3e-02 b 1.1e+32 minESS/N 0.30 viol 0.00
+step           30 RA-full:no 1/ESS cov correction 5/.3/.3              med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 | L(mean) 0.0e+00 sd 3.1e-02 b 3.7e+33 minESS/N 0.21 viol 0.01
+step           30 RA-full:b growth cap 10x 5/.3/.3              med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 | L(mean) 0.0e+00 sd 3.3e-02 b 2.9e+106 minESS/N 0.25 viol 0.00
+step           30 RA-full:c=1e-3 const   5/.3/.3              med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 | L(mean) 0.0e+00 sd 1.9e-01 b 6.0e+00 minESS/N 0.16 viol 0.12
+step           30 RA-full:c=1e-2 decaying 5/.3/.3              med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 | L(mean) 0.0e+00 sd 3.3e-02 b 7.5e+32 minESS/N 0.23 viol 0.01
+-- aggressive N=5d rho=.1 alpha=1: does the monotone b cause the stall?
+sphere         30 RA-full:mono           5/.1/1               med 1.79e+01 [1.5e+01,1.9e+01] solved  0/15 | sd at gens 5/20/last 4.4e-01 6.9e-03 9.7e-15 ESS/N 0.013 viol 0.37
+sphere         30 RA-full:free [breaks Thm3] 5/.1/1               med 1.78e+01 [1.5e+01,1.9e+01] solved  0/15 | sd at gens 5/20/last 4.5e-01 6.9e-03 2.9e-10 ESS/N 0.105 viol 0.00
+sphere         30 RA-full:c=1e-2 decaying 5/.1/1               med 7.98e-15 [6.6e-15,9.1e-15] solved 13/15 | sd at gens 5/20/last 6.1e-01 1.3e-01 5.3e-08 ESS/N 0.100 viol 0.08
+rosenbrock     30 RA-full:mono           5/.1/1               med 3.82e+03 [2.4e+03,5.6e+03] solved  0/15 | sd at gens 5/20/last 7.4e-01 1.6e-02 3.7e-15 ESS/N 0.017 viol 0.38
+rosenbrock     30 RA-full:free [breaks Thm3] 5/.1/1               med 3.82e+03 [2.4e+03,5.6e+03] solved  0/15 | sd at gens 5/20/last 7.4e-01 1.6e-02 1.1e-10 ESS/N 0.103 viol 0.00
+rosenbrock     30 RA-full:c=1e-2 decaying 5/.1/1               med 1.08e+02 [3.7e+01,1.4e+02] solved  0/15 | sd at gens 5/20/last 8.3e-01 1.4e-01 7.3e-07 ESS/N 0.087 viol 0.18
+-- longer budget, Rosenbrock d=10, default setting
+rosenbrock     10 RA-full B=10000        5/.3/.3              med 4.21e+00 [3.4e+00,4.5e+00] solved  0/15
+rosenbrock     10 RA-full B=40000        5/.3/.3              med 3.62e+00 [2.8e+00,4.2e+00] solved  0/15
+rosenbrock     10 RA-full B=160000       5/.3/.3              med 3.62e+00 [2.8e+00,4.2e+00] solved  0/15
+t 204.91509199142456

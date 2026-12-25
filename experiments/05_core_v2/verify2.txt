@@ -1,0 +1,15 @@
+=== Claims 2/3: rate measured ONLY above the floating-point floor ===
+  n=6 a=0.30 b=1.5 sc= 1 | usable steps 79 | rate 0.87724100 vs 1-a=0.70000000 | max dev 3.00e-01
+  n=6 a=0.50 b=2.0 sc= 1 | usable steps 79 | rate 0.92068082 vs 1-a=0.50000000 | max dev 5.00e-01
+  n=7 a=0.20 b=1.0 sc= 1 | usable steps 79 | rate 0.81685371 vs 1-a=0.80000000 | max dev 1.61e-01
+  n=6 a=0.40 b=1.0 sc= 5 | usable steps 79 | rate 0.99932410 vs 1-a=0.60000000 | max dev 8.14e-01
+
+=== Claim 1: average squared gradient, loss WITH a pairwise part plus 3-way epistasis ===
+  a=0.3 b=1.0 eps=1.0 | run-mean T=100 9.0639e-02  T=400 2.2660e-02  T=800 1.1330e-02 | T*mean roughly flat: 9.064 9.064 9.064
+  a=0.2 b=1.5 eps=1.0 | run-mean T=100 4.9267e-01  T=400 1.2317e-01  T=800 6.1584e-02 | T*mean roughly flat: 49.267 49.267 49.267
+  a=0.3 b=1.0 eps=3.0 | run-mean T=100 2.1169e-01  T=400 5.2923e-02  T=800 2.6462e-02 | T*mean roughly flat: 21.169 21.169 21.169
+
+=== Claim 4 ===
+  a=0.5 v=0.05 | limsup 0.05000000 | v/a 0.10000000 | ratio 0.5000
+  a=0.3 v=0.05 | limsup 0.11666667 | v/a 0.16666667 | ratio 0.7000
+  a=0.2 v=0.02 | limsup 0.08000000 | v/a 0.10000000 | ratio 0.8000

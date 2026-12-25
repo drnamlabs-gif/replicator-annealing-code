@@ -1,0 +1,12 @@
+SK SA (1000, 0.5) gap med 0.000 mean 0.334 hit 6/10 evals-at-best med 5767 197s
+SK genes (200, 0.3) gap med 4.928 mean 4.867 hit 0/10 evals-at-best med 11500 197s
+SK hebb (500, 0.1) gap med 1.019 mean 1.299 hit 0/10 evals-at-best med 6750 197s
+SK LA (200, 1.1) gap med 0.000 mean 0.000 hit 10/10 evals-at-best med 4600 197s
+NK SA (12000, 2) gap med 0.179 mean 0.445 hit 2/10 evals-at-best med 6745 267s
+NK genes (500, 1) gap med 0.575 mean 0.480 hit 3/10 evals-at-best med 10750 267s
+NK hebb (500, 0.3) gap med 1.053 mean 1.116 hit 1/10 evals-at-best med 4750 267s
+NK LA (500, 1.3) gap med 0.000 mean 0.066 hit 7/10 evals-at-best med 5500 267s
+trap SA (12000, 2) gap med 5.500 mean 5.400 hit 0/10 evals-at-best med 4102 369s
+trap genes (200, 0.3) gap med 8.000 mean 8.000 hit 0/10 evals-at-best med 5300 369s
+trap hebb (200, 0.1) gap med 2.500 mean 3.700 hit 4/10 evals-at-best med 1900 369s
+trap LA (200, 1.3) gap med 3.000 mean 3.300 hit 0/10 evals-at-best med 9000 369s

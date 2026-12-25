@@ -1,0 +1,13 @@
+     Thm4/4': last step size after 1000 generations, max over 12 runs: c>0 0.0e+00, c=0 5.6e-53
+[ok] Prop separable: same limit from 3 random starts, -max diff: cases=12 worst value=-3.331e-16
+   -- t4 52.9s
+COUNTEREXAMPLES
+ (a) trap L(|x|)=(.5,2,3,0), uniform start, b=0.1, c=0.0: mu_inf=[0. 0. 0.], E L=0.5000, min L=0
+ (a) trap L(|x|)=(.5,2,3,0), uniform start, b=0.5, c=0.0: mu_inf=[1. 1. 1.], E L=0.0000, min L=0
+ (a) trap L(|x|)=(.5,2,3,0), uniform start, b=0.5, c=0.001: mu_inf=[0.9994 0.9994 0.9994], E L=0.0058, min L=0
+ (b) d=1, L=(1,0), c=0, b=1: logit lambda_t at t=0,10,20,30: [0.0, 10.0, 20.0, 30.0] -> diverges; no stationary point exists
+ (c) same L, N=2, c=0, a=1, mu=1/2: P(both samples are 0)=1/4 -> mu'=0 forever (Psi drops from positive mean fitness gain to its minimum)
+ (d) mean loss can rise in one exact step (c=0,a=1,d=2; order 00,01,10,11): L=[4. 0. 1. 5.] mu=[0.7 0.2] b=2.0  E L 2.2200->2.5308 while F 0.9980->0.7187
+ (e) annealed F is weak for large b: population FROZEN at uniform, L=OneMax loss, d=8: F_b = [np.float64(3.0391), np.float64(0.5545), np.float64(0.0555), np.float64(0.0055)] though E L stays 4
+   -- counterexamples 9.5s
+FAILED: none  total 62s

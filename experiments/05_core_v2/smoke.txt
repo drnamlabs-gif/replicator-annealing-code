@@ -1,0 +1,7 @@
+OneMax       exact      ref 0.000 | evo gap 0.000 @2710 | evo ridge~0 gap 0.000 @3309 | SA gap 0.000 @1994  (16s)
+LeadingOnes  exact      ref 0.000 | evo gap 3.000 @2132 | evo ridge~0 gap 3.000 @1865 | SA gap 0.000 @423  (20s)
+SK           best-known ref -38.288 | evo gap 0.000 @2472 | evo ridge~0 gap 0.000 @2675 | SA gap 0.000 @2211  (36s)
+SpinGlass2D  exact      ref -64.000 | evo gap 0.000 @2813 | evo ridge~0 gap 0.000 @2705 | SA gap 0.000 @7868  (52s)
+MaxCut       best-known ref -93.000 | evo gap 0.000 @2728 | evo ridge~0 gap 0.000 @3106 | SA gap 0.000 @5399  (7s)
+NK           best-known ref 7.815 | evo gap 0.000 @3697 | evo ridge~0 gap 0.000 @4152 | SA gap 0.000 @1921  (16s)
+Trap5        exact      ref 0.000 | evo gap 3.000 @7810 | evo ridge~0 gap 3.000 @9603 | SA gap 5.000 @10531  (23s)

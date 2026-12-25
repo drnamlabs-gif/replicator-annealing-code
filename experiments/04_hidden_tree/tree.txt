@@ -1,0 +1,28 @@
+randtree n=16 RA-tree success 30/30 median evals 643 (IQR 520-760) cfg 4
+randtree n=16 RA-product success 26/30 median evals 1062 (IQR 975-1328) cfg 1
+randtree n=16 SA success 30/30 median evals 127 (IQR 69-630) cfg 0
+randtree n=32 RA-tree success 29/30 median evals 2636 (IQR 2503-2845) cfg 5
+randtree n=32 RA-product success 24/30 median evals 4337 (IQR 4059-5090) cfg 2
+randtree n=32 SA success 30/30 median evals 2128 (IQR 453-3450) cfg 4
+randtree n=64 RA-tree success 28/30 median evals 9522 (IQR 9004-10383) cfg 6
+randtree n=64 RA-product success 11/30 median evals 4000000 (IQR 6095-4000000) cfg 5
+randtree n=64 SA success 30/30 median evals 5249 (IQR 3496-16737) cfg 4
+randtree n=128 RA-tree success 28/30 median evals 30687 (IQR 28655-32072) cfg 7
+randtree n=128 RA-product success 8/30 median evals 4000000 (IQR 55159-4000000) cfg 7
+randtree n=128 SA success 19/30 median evals 218858 (IQR 67278-4000000) cfg 9
+chain n=16 RA-tree success 29/30 median evals 527 (IQR 503-763) cfg 4
+chain n=16 RA-product success 12/30 median evals 4000000 (IQR 4052-4000000) cfg 9
+chain n=16 SA success 30/30 median evals 669 (IQR 222-1285) cfg 8
+chain n=32 RA-tree success 30/30 median evals 2511 (IQR 2160-2551) cfg 5
+chain n=32 RA-product success 1/30 median evals 4000000 (IQR 4000000-4000000) cfg 9
+chain n=32 SA success 30/30 median evals 12056 (IQR 2612-23030) cfg 1
+chain n=64 RA-tree success 29/30 median evals 9833 (IQR 9011-10233) cfg 6
+chain n=64 RA-product success 0/30 median evals 4000000 (IQR 4000000-4000000) cfg 0
+chain n=64 SA success 12/30 median evals 4000000 (IQR 264030-4000000) cfg 6
+chain n=128 RA-tree success 14/30 median evals 4000000 (IQR 48402-4000000) cfg 11
+chain n=128 RA-product success 0/30 median evals 4000000 (IQR 4000000-4000000) cfg 0
+chain n=128 SA success 0/30 median evals 4000000 (IQR 4000000-4000000) cfg 11
+
+real	7m0.966s
+user	7m0.009s
+sys	0m0.004s

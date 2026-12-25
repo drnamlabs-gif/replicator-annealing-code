@@ -1,0 +1,6 @@
+step heur N=80: mean-net solves 20/20 | pop loss<1/16: 19 | median loss 0.0286 | start0 0.031 | 1s
+step heur N=150: mean-net solves 20/20 | pop loss<1/16: 20 | median loss 0.0091 | start0 0.009 | 1s
+step heur N=400: mean-net solves 17/20 | pop loss<1/16: 17 | median loss 0.0018 | start0 0.125 | 2s
+step heur N=1500: mean-net solves 20/20 | pop loss<1/16: 20 | median loss 0.0030 | start0 0.001 | 5s
+step heur N=6000: mean-net solves 19/20 | pop loss<1/16: 19 | median loss 0.0065 | start0 0.126 | 25s
+step heur N=25000: mean-net solves 19/20 | pop loss<1/16: 19 | median loss 0.0080 | start0 0.127 | 116s

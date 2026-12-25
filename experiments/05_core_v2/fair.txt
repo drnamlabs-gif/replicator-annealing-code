@@ -1,0 +1,11 @@
+backprop vs finite difference max err 2.8e-11
+init 0.5 gd 5.0 solved 20/30 median steps when solved 189.5
+init 0.5 adam 0.01 solved 20/30 median steps when solved 1130.5
+init 0.5 adam 0.1 solved 16/30 median steps when solved 94.0
+init 1.0 gd 5.0 solved 18/30 median steps when solved 187.0
+init 1.0 adam 0.01 solved 16/30 median steps when solved 1285.0
+init 1.0 adam 0.1 solved 17/30 median steps when solved 122.0
+init 1.5 gd 5.0 solved 14/30 median steps when solved 187.0
+init 1.5 adam 0.01 solved 14/30 median steps when solved 1351.5
+init 1.5 adam 0.1 solved 15/30 median steps when solved 142.0
+evolution solved 30/30 median evals 14850.0

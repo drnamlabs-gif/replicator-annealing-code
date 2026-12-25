@@ -1,0 +1,42 @@
+[ok] Thm1 product: gain >= lower bound: cases=6000 worst slack=-3.561e-16
+[ok] Thm1 product: lower bound >=0: cases=6000 worst slack=9.356e-16
+[ok] Thm1/2 product: identities (gain-low=KL(q||q'), E_r log=KL(p'||p), mirror step), -max err: cases=6000 worst value=-2.544e-13
+[ok] Thm2 product: KL >= 2||dmu||^2 (dimension free): cases=6000 worst slack=-6.437e-17
+[ok] Thm2 product: gain >= 2a(2-a)/(1+c)||grad||^2: cases=6000 worst slack=-2.692e-31
+   -- t12_product 15.8s
+[ok] Thm2 rate: bound(sup Phi<=0) - min||grad||^2, every prefix: cases=9000 worst slack=1.952e-05
+   -- t2_rate 8.7s
+[ok] Thm1 Chow-Liu tree (structure changed in 750): cases=1500 worst slack=-2.674e-16
+[ok]   tree: E_r log p'/p >= KL(refit old tree||p): cases=1500 worst slack=-8.415e-14
+[ok] Thm1 fixed-tree refit: cases=1500 worst slack=-4.772e-16
+     tree: max |E_r log(p'/p)-KL(p'||p)| = 0.121  (so the v1 equality FAILS once structure is learned)
+   -- t1_tree 18.4s
+Tree-step variants that are NOT Thm 1 steps (times Phi_b,c decreased; worst):
+     per-locus bit-flip mutation instead of immigrants: 6/1500, worst dPhi=-0.123
+     random structure mutation, no acceptance test: 14/1500, worst dPhi=-0.166
+     structure from unsmoothed q, parameters from r: 0/1500, worst dPhi=0
+   -- tree_breakers 16.6s
+[ok] Thm1 Gaussian full-cov 1D/2D, multimodal W (closed form): cases=5000 worst slack=4.894e-12
+   -- t1_gauss 7.6s
+[ok] Thm1 Gaussian 1D Rastrigin-type L (quadrature): cases=300 worst slack=1.728e-09
+   -- t1_gauss_grid 5.2s
+[ok] Thm3 (relaxed: b up, c/b down; c itself rose 2699 times; random alpha_t; product+tree): cases=11700 worst slack=-1.053e-16
+[ok] Thm3 F>=min L: cases=12000 worst slack=5.559e-16
+   -- t3 34.0s
+[ok] Thm5 Cov_p - e^{-bD}Cov_q >= 0 (min eig): cases=3000 worst slack=-8.327e-17
+[ok] Thm5 Cov_q - e^{-bD}Cov_p >= 0 (min eig): cases=3000 worst slack=-1.943e-16
+     tightness: two-point p=(1e-6,1-1e-6), ratio 50: Var_q/Var_p = 49.9951
+   -- t5 1.2s
+[ok] Thm5 one-step: G' + L'KL(p'||p*) <= (L'-s)KL(p||p*): cases=10000 worst slack=-8.134e-15
+[ok] Thm5 gap <= L' rho^t KL(p_0||p*): cases=10000 worst slack=-1.471e-15
+[ok] Thm5 remark KL(p0||p*) <= log(1+c)/c <= 1 nat: cases=400 worst slack=1.103e-01
+     v1 per-step contraction of Phi*-Phi itself: worst slack=1.236e-08 (rho, ratio)=(np.float64(0.10448679031147634), np.float64(0.0013832233616621426)) -> no violation found (not proved)
+   -- t5_rate 92.6s
+[ok] Thm6 unbiased (exhaustive, 71112 samples enumerated), -max err: cases=300 worst value=-6.217e-15
+[ok] Thm6 weights >=0: cases=300 worst slack=1.562e-02
+[ok] Thm6 box, every outcome: cases=300 worst slack=1.813e-04
+[ok] Thm6 coordinate variance <= 4.5/N: cases=300 worst slack=5.143e-01
+[ok] Thm6 <grad_mu,grad_l> >= 4||grad_l||^2: cases=300 worst slack=0.000e+00
+   -- t6 0.1s
+     Thm6 illustration ||grad Psi|| along one noisy run: ['0:4.34e-02', '600:8.57e-03', '6000:2.68e-03', '60000:7.08e-04']
+   -- t6_sa 1.0s

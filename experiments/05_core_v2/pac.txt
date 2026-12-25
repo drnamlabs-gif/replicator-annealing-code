@@ -1,0 +1,19 @@
+identity err 7.5e-15 | generation bound violated 0/180 | regression bound: applicable 22, violated 2, max ratio 1.657
+NK infinite U0 0.5402 U_end 0.4234
+  N=  100 mean gap 9.83e-03  N*gap 0.983
+  N=  200 mean gap 1.99e-03  N*gap 0.398
+  N=  400 mean gap 6.19e-04  N*gap 0.248
+  N=  800 mean gap 1.07e-04  N*gap 0.086
+  N= 1600 mean gap -9.86e-05  N*gap -0.158
+  N= 3200 mean gap -2.17e-05  N*gap -0.069
+  N= 6400 mean gap -1.07e-05  N*gap -0.069
+  N=12800 mean gap -5.67e-05  N*gap -0.726
+pairwise infinite U0 0.5595 U_end 0.3577
+  N=  100 mean gap 2.33e-04  N*gap 0.023
+  N=  200 mean gap 5.78e-06  N*gap 0.001
+  N=  400 mean gap 2.78e-17  N*gap 0.000
+  N=  800 mean gap 2.78e-17  N*gap 0.000
+  N= 1600 mean gap 3.24e-17  N*gap 0.000
+  N= 3200 mean gap 1.39e-17  N*gap 0.000
+  N= 6400 mean gap 3.24e-17  N*gap 0.000
+  N=12800 mean gap 4.16e-17  N*gap 0.000

@@ -1,0 +1,3 @@
+C1 continuous Gaussian: steps 18278 | max F increase, fixed b: 5.55e-17 | max Thm1 lower-bound violation (rel) 2.84e-15 | max F increase with annealing jumps up to 10x: 4.34e-19 | min sd 2.0e-02, runs stopped at grid limit 194
+C2 2-D full covariance: steps 415 max F increase -1.09e-03
+C3 finite-grid family: grad identity err 7.6e-11 | max Phi decrease 2.7e-15 | times above D^2 bound 0 of 36000 | median min|grad|^2 at T=10,100,1000: [6.47770116e-03 3.75527112e-11 5.76776177e-25]

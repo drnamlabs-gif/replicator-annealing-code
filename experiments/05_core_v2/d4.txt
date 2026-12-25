@@ -1,0 +1,10 @@
+step start 0 N=80 solved 18/20
+step start 0 N=150 solved 18/20
+step start 0 N=400 solved 8/20
+step start 0 N=1500 solved 8/20
+step start 0 N=6000 solved 2/20
+tanh start 0 N=80 solved 19/20
+tanh start 0 N=150 solved 16/20
+tanh start 0 N=400 solved 10/20
+tanh start 0 N=1500 solved 7/20
+tanh start 0 N=6000 solved 4/20

@@ -1,0 +1,10 @@
+hidden tree d=6: success {'product': np.int64(182), 'tree': np.int64(196)} of 200 | max L1(RA-tree, Gibbs) 2.9e-15
+tries 2999
+kappa 1e+00 RA-full evals median 12000, GD steps median 1
+kappa 1e+02 RA-full evals median 10500, GD steps median 380
+kappa 1e+04 RA-full evals median 9000, GD steps median 15229
+kappa 1e+06 RA-full evals median 8000, GD steps median 96462
+
+real	0m11.195s
+user	0m11.131s
+sys	0m0.032s

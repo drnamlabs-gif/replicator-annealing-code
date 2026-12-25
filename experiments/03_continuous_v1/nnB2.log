@@ -1,0 +1,2 @@
+free b [breaks Thm3] test acc @90/300/1000/3000 & ESS/N [0.874 0.947 0.965 0.97  0.312] IQR final [0.967 0.97 ]
+monotone b, alpha .3 test acc @90/300/1000/3000 & ESS/N [0.748 0.919 0.96  0.97  0.078] IQR final [0.967 0.975]

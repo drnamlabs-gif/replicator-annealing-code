@@ -1,0 +1,109 @@
+sphere     10 RA-full   (15, 0.1, 1.0)     med 3.73e-19 [5.3e-20,1.9e-07] solved 12/15 ev 3750.0
+sphere     10 RA-diag   (5, 0.1, 1.0)      med 2.76e-30 [2.2e-30,1.9e-19] solved 15/15 ev 1350.0
+sphere     10 CMA-ES    (1.0, 1)           med 7.42e-15 [6.4e-15,8.7e-15] solved 15/15 ev 1140.0
+sphere     10 DE        (30, 'best', 0.9)  med 1.20e-28 [2.5e-29,3.3e-28] solved 15/15 ev 2550.0
+sphere     10 SA        (10.0, 1e-08)      med 1.63e-08 [1.4e-08,2.4e-08] solved 15/15 ev 8048.0
+sphere     10 (1+1)-ES  (1.0, 0.33)        med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 ev 547.0
+sphere     10 Random    ()                 med 1.05e+01 [8.9e+00,1.1e+01] solved  0/15 ev -
+sphere     10 GD        (0.1,)             med 3.16e-30 [2.6e-30,3.8e-30] solved 15/15 ev 120.0
+sphere     10 Adam      (1.0, 0)           med 2.13e-31 [1.7e-31,3.1e-31] solved 15/15 ev 465.0
+ellipsoid  10 RA-full   (5, 0.1, 0.3)      med 6.06e-12 [3.4e-12,1.0e-11] solved 15/15 ev 7200.0
+ellipsoid  10 RA-diag   (5, 0.1, 0.3)      med 9.38e+02 [3.9e+02,1.5e+03] solved  0/15 ev -
+ellipsoid  10 CMA-ES    (1.0, 1)           med 7.74e-15 [6.4e-15,8.9e-15] solved 15/15 ev 3720.0
+ellipsoid  10 DE        (100, 'best', 0.9) med 3.77e+00 [2.2e+00,1.4e+01] solved  0/15 ev -
+ellipsoid  10 SA        (1.0, 0.001)       med 1.93e+02 [1.3e+02,6.8e+02] solved  0/15 ev -
+ellipsoid  10 (1+1)-ES  (0.3, 1.0)         med 1.93e+02 [9.3e+01,3.6e+02] solved  0/15 ev -
+ellipsoid  10 Random    ()                 med 5.31e+04 [3.1e+04,6.0e+04] solved  0/15 ev -
+ellipsoid  10 GD        (1e-07,)           med 1.58e+03 [1.1e+03,2.1e+03] solved  0/15 ev -
+ellipsoid  10 Adam      (1.0, 0)           med 4.68e+00 [4.1e+00,9.0e+00] solved  0/15 ev -
+rosenbrock 10 RA-full   (5, 0.1, 0.3)      med 4.23e+00 [3.9e+00,5.2e+00] solved  0/15 ev -
+rosenbrock 10 RA-diag   (5, 0.1, 0.3)      med 6.28e+00 [6.1e+00,6.4e+00] solved  0/15 ev -
+rosenbrock 10 CMA-ES    (1.0, 1)           med 8.91e-15 [6.7e-15,9.1e-15] solved 15/15 ev 4960.0
+rosenbrock 10 DE        (30, 'best', 0.9)  med 9.68e-02 [6.2e-05,1.1e+00] solved  3/15 ev 9330.0
+rosenbrock 10 SA        (1.0, 1e-08)       med 1.39e+00 [1.1e+00,4.1e+00] solved  0/15 ev -
+rosenbrock 10 (1+1)-ES  (0.3, 0.33)        med 1.43e+00 [1.1e+00,1.9e+00] solved  0/15 ev -
+rosenbrock 10 Random    ()                 med 2.21e+03 [1.7e+03,2.6e+03] solved  0/15 ev -
+rosenbrock 10 GD        (0.0001,)          med 5.73e+00 [4.7e+00,6.6e+00] solved  0/15 ev -
+rosenbrock 10 Adam      (1.0, 1)           med 2.24e-15 [3.3e-17,3.5e-07] solved 12/15 ev 4116.0
+rastrigin  10 RA-full   (5, 0.1, 0.3)      med 3.98e+00 [3.5e+00,5.5e+00] solved  0/15 ev -
+rastrigin  10 RA-diag   (15, 0.3, 1.0)     med 9.95e-01 [6.3e-02,1.5e+00] solved  2/15 ev -
+rastrigin  10 CMA-ES    (3.0, 10)          med 1.99e+00 [1.0e+00,2.2e+00] solved  0/15 ev -
+rastrigin  10 DE        (30, 'best', 0.3)  med 9.95e-01 [5.0e-01,1.5e+00] solved  3/15 ev 8340.0
+rastrigin  10 SA        (1.0, 1e-08)       med 3.58e+01 [2.9e+01,4.5e+01] solved  0/15 ev -
+rastrigin  10 (1+1)-ES  (3.0, 0.33)        med 4.38e+01 [3.5e+01,5.7e+01] solved  0/15 ev -
+rastrigin  10 Random    ()                 med 6.92e+01 [6.2e+01,7.2e+01] solved  0/15 ev -
+rastrigin  10 GD        (0.001,)           med 2.98e+01 [2.9e+01,3.7e+01] solved  0/15 ev -
+rastrigin  10 Adam      (0.003, 0)         med 2.98e+01 [2.9e+01,3.7e+01] solved  0/15 ev -
+ackley     10 RA-full   (15, 0.3, 1.0)     med 1.25e-08 [8.2e-09,2.1e-08] solved 14/15 ev 8250.0
+ackley     10 RA-diag   (5, 0.3, 1.0)      med 4.00e-15 [4.0e-15,4.0e-15] solved 15/15 ev 3000.0
+ackley     10 CMA-ES    (1.0, 1)           med 7.55e-15 [7.5e-15,7.5e-15] solved 14/15 ev 2095.0
+ackley     10 DE        (30, 'best', 0.3)  med 1.93e-09 [1.4e-09,3.4e-09] solved 15/15 ev 7200.0
+ackley     10 SA        (1.0, 1e-08)       med 6.78e+00 [5.7e+00,7.1e+00] solved  3/15 ev 8289.0
+ackley     10 (1+1)-ES  (1.0, 1.0)         med 2.81e+00 [1.8e+00,4.9e+00] solved  2/15 ev 1076.5
+ackley     10 Random    ()                 med 5.33e+00 [5.1e+00,5.5e+00] solved  0/15 ev -
+ackley     10 GD        (1.0,)             med 5.03e-01 [3.8e-01,6.1e-01] solved  0/15 ev -
+ackley     10 Adam      (0.003, 0)         med 5.73e+00 [5.6e+00,6.1e+00] solved  0/15 ev -
+step       10 RA-full   (15, 0.1, 1.0)     med 0.00e+00 [0.0e+00,0.0e+00] solved 14/15 ev 1500.0
+step       10 RA-diag   (5, 0.1, 1.0)      med 0.00e+00 [0.0e+00,0.0e+00] solved 13/15 ev 550.0
+step       10 CMA-ES    (1.0, 1)           med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 ev 410.0
+step       10 DE        (30, 'best', 0.9)  med 0.00e+00 [0.0e+00,3.1e-02] solved 11/15 ev 1110.0
+step       10 SA        (1.0, 1e-08)       med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 ev 2057.0
+step       10 (1+1)-ES  (0.3, 0.33)        med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 ev 445.0
+step       10 Random    ()                 med 1.05e+01 [8.4e+00,1.2e+01] solved  0/15 ev -
+step       10 GD        (1.0,)             med 3.19e+01 [2.5e+01,3.3e+01] solved  0/15 ev -
+step       10 Adam      (0.003, 0)         med 3.19e+01 [2.5e+01,3.3e+01] solved  0/15 ev -
+sphere     30 RA-full   (5, 0.1, 0.3)      med 1.56e-09 [8.2e-10,4.6e-09] solved 15/15 ev 23250.0
+sphere     30 RA-diag   (5, 0.1, 1.0)      med 3.72e-29 [3.0e-29,4.3e-29] solved 15/15 ev 6750.0
+sphere     30 CMA-ES    (3.0, 1)           med 8.84e-15 [8.6e-15,9.4e-15] solved 15/15 ev 3262.0
+sphere     30 DE        (30, 'best', 0.3)  med 1.27e-18 [1.0e-18,2.4e-18] solved 15/15 ev 12360.0
+sphere     30 SA        (1.0, 1e-08)       med 8.85e-08 [8.4e-08,9.6e-08] solved 15/15 ev 25927.0
+sphere     30 (1+1)-ES  (0.3, 1.0)         med 6.90e-31 [6.0e-31,1.1e-30] solved 15/15 ev 1631.0
+sphere     30 Random    ()                 med 9.98e+01 [9.5e+01,1.0e+02] solved  0/15 ev -
+sphere     30 GD        (0.1,)             med 9.54e-30 [9.0e-30,9.9e-30] solved 15/15 ev 126.0
+sphere     30 Adam      (0.1, 0)           med 3.85e-34 [2.4e-35,1.3e-33] solved 15/15 ev 513.0
+ellipsoid  30 RA-full   (5, 0.3, 0.3)      med 4.73e-02 [2.0e-02,1.6e-01] solved  0/15 ev -
+ellipsoid  30 RA-diag   (5, 0.1, 0.3)      med 1.01e+04 [6.1e+03,1.4e+04] solved  0/15 ev -
+ellipsoid  30 CMA-ES    (3.0, 1)           med 9.59e-15 [9.2e-15,1.0e-14] solved 15/15 ev 26474.0
+ellipsoid  30 DE        (30, 'best', 0.9)  med 2.33e+03 [1.7e+03,3.3e+03] solved  0/15 ev -
+ellipsoid  30 SA        (1.0, 1e-08)       med 1.27e+03 [6.6e+02,1.5e+03] solved  0/15 ev -
+ellipsoid  30 (1+1)-ES  (3.0, 0.33)        med 1.62e+03 [1.3e+03,1.9e+03] solved  0/15 ev -
+ellipsoid  30 Random    ()                 med 1.27e+06 [1.1e+06,1.4e+06] solved  0/15 ev -
+ellipsoid  30 GD        (1e-07,)           med 1.38e+03 [1.1e+03,1.6e+03] solved  0/15 ev -
+ellipsoid  30 Adam      (0.1, 0)           med 3.22e+00 [2.8e+00,7.7e+00] solved  0/15 ev -
+rosenbrock 30 RA-full   (5, 0.3, 0.3)      med 2.64e+01 [2.6e+01,2.7e+01] solved  0/15 ev -
+rosenbrock 30 RA-diag   (5, 0.1, 0.3)      med 2.65e+01 [2.6e+01,2.7e+01] solved  0/15 ev -
+rosenbrock 30 CMA-ES    (1.0, 1)           med 5.42e-01 [1.5e-01,8.1e-01] solved  0/15 ev -
+rosenbrock 30 DE        (30, 'best', 0.3)  med 2.45e+01 [2.4e+01,2.8e+01] solved  0/15 ev -
+rosenbrock 30 SA        (1.0, 0.001)       med 1.65e+01 [1.5e+01,1.9e+01] solved  0/15 ev -
+rosenbrock 30 (1+1)-ES  (3.0, 1.0)         med 1.91e+01 [1.8e+01,2.0e+01] solved  0/15 ev -
+rosenbrock 30 Random    ()                 med 8.35e+04 [7.3e+04,9.4e+04] solved  0/15 ev -
+rosenbrock 30 GD        (0.0001,)          med 2.08e+01 [1.3e+01,2.3e+01] solved  0/15 ev -
+rosenbrock 30 Adam      (1.0, 1)           med 0.00e+00 [0.0e+00,2.0e+00] solved 10/15 ev 19185.0
+rastrigin  30 RA-full   (5, 0.3, 0.3)      med 1.26e+01 [9.3e+00,1.7e+01] solved  0/15 ev -
+rastrigin  30 RA-diag   (15, 0.1, 1.0)     med 7.98e+00 [5.5e+00,1.0e+01] solved  0/15 ev -
+rastrigin  30 CMA-ES    (1.0, 4)           med 1.29e+01 [1.1e+01,1.5e+01] solved  0/15 ev -
+rastrigin  30 DE        (30, 'best', 0.9)  med 7.86e+01 [6.8e+01,9.2e+01] solved  0/15 ev -
+rastrigin  30 SA        (10.0, 1e-08)      med 1.17e+02 [1.0e+02,1.4e+02] solved  0/15 ev -
+rastrigin  30 (1+1)-ES  (0.3, 1.0)         med 8.26e+01 [6.9e+01,9.6e+01] solved  0/15 ev -
+rastrigin  30 Random    ()                 med 3.39e+02 [3.4e+02,3.4e+02] solved  0/15 ev -
+rastrigin  30 GD        (0.001,)           med 8.36e+01 [7.5e+01,8.8e+01] solved  0/15 ev -
+rastrigin  30 Adam      (0.003, 0)         med 8.36e+01 [7.5e+01,8.8e+01] solved  0/15 ev -
+ackley     30 RA-full   (5, 0.1, 0.3)      med 2.55e-04 [1.0e-04,1.2e-03] solved  0/15 ev -
+ackley     30 RA-diag   (5, 0.1, 1.0)      med 4.00e-15 [4.0e-15,7.5e-15] solved 13/15 ev 11250.0
+ackley     30 CMA-ES    (1.0, 1)           med 7.55e-15 [7.5e-15,7.5e-15] solved 15/15 ev 5418.0
+ackley     30 DE        (30, 'best', 0.3)  med 1.17e-09 [8.3e-10,1.5e-09] solved 15/15 ev 21330.0
+ackley     30 SA        (10.0, 0.001)      med 7.26e+00 [7.1e+00,7.4e+00] solved  0/15 ev -
+ackley     30 (1+1)-ES  (3.0, 0.33)        med 5.06e+00 [4.3e+00,5.2e+00] solved  0/15 ev -
+ackley     30 Random    ()                 med 7.75e+00 [7.7e+00,8.0e+00] solved  0/15 ev -
+ackley     30 GD        (0.1,)             med 5.35e+00 [5.3e+00,5.6e+00] solved  0/15 ev -
+ackley     30 Adam      (0.003, 0)         med 5.29e+00 [5.2e+00,5.5e+00] solved  0/15 ev -
+step       30 RA-full   (5, 0.1, 0.3)      med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 ev 9150.0
+step       30 RA-diag   (5, 0.1, 1.0)      med 0.00e+00 [0.0e+00,0.0e+00] solved 14/15 ev 2850.0
+step       30 CMA-ES    (3.0, 1)           med 0.00e+00 [0.0e+00,0.0e+00] solved 13/15 ev 1358.0
+step       30 DE        (30, 'best', 0.3)  med 0.00e+00 [0.0e+00,0.0e+00] solved 14/15 ev 5295.0
+step       30 SA        (1.0, 1e-08)       med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 ev 8756.0
+step       30 (1+1)-ES  (3.0, 1.0)         med 0.00e+00 [0.0e+00,0.0e+00] solved 15/15 ev 5172.0
+step       30 Random    ()                 med 9.88e+01 [9.5e+01,1.0e+02] solved  0/15 ev -
+step       30 GD        (1.0,)             med 7.91e+01 [7.4e+01,8.4e+01] solved  0/15 ev -
+step       30 Adam      (0.003, 0)         med 7.91e+01 [7.4e+01,8.4e+01] solved  0/15 ev -
+{'RA-full': 19.1, 'RA-diag': 15.9, 'CMA-ES': 262.5, 'DE': 15.6, 'SA': 20.1, '(1+1)-ES': 18.2, 'Random': 3.3, 'GD': 6.4, 'Adam': 9.1}

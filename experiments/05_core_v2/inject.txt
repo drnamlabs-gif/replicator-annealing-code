@@ -1,0 +1,8 @@
+screen: large pop stuck on 7/60 new starts: [26, 27, 28, 51, 60, 61, 72] 13s
+large 6000, no noise     solved 3/70 per start [3, 0, 0, 0, 0, 0, 0] 42s
+small 150                solved 42/70 per start [6, 7, 5, 0, 9, 8, 7] 44s
+large + noise of 150     solved 37/70 per start [3, 2, 9, 2, 8, 8, 5] 88s
+large + noise of 400     solved 11/70 per start [1, 1, 4, 1, 3, 1, 0] 125s
+large + noise of 1500    solved 2/70 per start [2, 0, 0, 0, 0, 0, 0] 155s
+EASY large no noise 20 /20
+EASY large + noise 150 20 /20

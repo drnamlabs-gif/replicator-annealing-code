@@ -1,0 +1,13 @@
+gradcheck 1.5768506500535295e-09
+measured backprop/forward time ratio 1.64
+tanh  RA learned hidden                     cfg 0.1/1.0/0.3     test acc med 0.932 [0.927,0.935] | at step 90/300/1000: 0.892/0.945/0.924 | train 0.998 | fwd-equiv 300000 | 7.6s/run | ESS/N 0.06
+tanh  RA frozen hidden                      cfg 0.1/1.0/0.1     test acc med 0.846 [0.844,0.851] | at step 90/300/1000: 0.673/0.748/0.809 | train 0.844 | fwd-equiv 300000 | 5.6s/run | ESS/N 0.02
+tanh  Adam backprop                         cfg 0.01/adam       test acc med 0.975 [0.975,0.975] | at step 90/300/1000: 0.940/0.970/0.972 | train 1.000 | fwd-equiv 9000 | 0.3s/run | ESS/N 0.00
+tanh  SGD backprop                          cfg 0.1/sgd         test acc med 0.962 [0.960,0.967] | at step 90/300/1000: 0.786/0.924/0.955 | train 0.988 | fwd-equiv 9000 | 0.2s/run | ESS/N 0.00
+tanh  Adam frozen hidden                    cfg 0.3/adam        test acc med 0.859 [0.846,0.869] | at step 90/300/1000: 0.776/0.826/0.834 | train 0.878 | fwd-equiv 9000 | 0.3s/run | ESS/N 0.00
+sign  RA learned hidden                     cfg 0.1/1.0/0.3     test acc med 0.917 [0.909,0.922] | at step 90/300/1000: 0.771/0.889/0.877 | train 0.976 | fwd-equiv 300000 | 7.4s/run | ESS/N 0.05
+sign  RA frozen hidden                      cfg 0.1/1.0/0.3     test acc med 0.542 [0.486,0.544] | at step 90/300/1000: 0.486/0.486/0.514 | train 0.569 | fwd-equiv 300000 | 6.6s/run | ESS/N 0.09
+sign  Adam STE                              cfg 0.03/adam       test acc med 0.955 [0.952,0.962] | at step 90/300/1000: 0.932/0.952/0.952 | train 1.000 | fwd-equiv 9000 | 0.4s/run | ESS/N 0.00
+sign  SGD STE                               cfg 1.0/sgd         test acc med 0.957 [0.955,0.962] | at step 90/300/1000: 0.927/0.945/0.955 | train 1.000 | fwd-equiv 9000 | 0.4s/run | ESS/N 0.00
+sign  Adam frozen hidden                    cfg 0.03/adam       test acc med 0.521 [0.491,0.544] | at step 90/300/1000: 0.514/0.509/0.542 | train 0.570 | fwd-equiv 9000 | 0.5s/run | ESS/N 0.00
+sign  Adam true gradient (hidden grad = 0)  cfg 0.03/adam       test acc med 0.521 [0.491,0.544] | at step 90/300/1000: 0.514/0.509/0.542 | train 0.570 | fwd-equiv 9000 | 0.5s/run | ESS/N 0.00

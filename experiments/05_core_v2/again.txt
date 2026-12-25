@@ -1,0 +1,8 @@
+OneMax 2026 old gap 0.00@2710 | cap6 gap 0.00@2710 | SA 0.00@1994 34s
+LeadingOnes 2026 old gap 3.00@2132 | cap6 gap 0.00@2038 | SA 0.00@423 39s
+LeadingOnes 777 old gap 9.00@2423 | cap6 gap 0.00@3580 | SA 0.00@643 43s
+SK 2026 old gap 0.00@2472 | cap6 gap 0.00@3419 | SA 0.00@2211 69s
+SpinGlass2D 2026 old gap 0.00@2813 | cap6 gap 0.00@3121 | SA 0.00@7868 97s
+MaxCut 2026 old gap 0.00@2728 | cap6 gap 0.00@2728 | SA 0.00@5399 108s
+NK 2026 old gap 0.00@3697 | cap6 gap 0.00@4060 | SA 0.00@1921 121s
+Trap5 2026 old gap 3.00@7810 | cap6 gap 0.00@8134 | SA 5.00@10531 134s
